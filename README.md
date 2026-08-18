@@ -1,3 +1,5 @@
+
+
 # 2018百度前端技术学院
 
 ## 基础篇
@@ -11,6 +13,7 @@
 - [第三十四天到第三十六天：我是精明的小卖家（二）](https://chjxx.github.io/2018-baiduIFE/basic/34-36/build/)
 - [第三十七天到第三十八天：我是精明的小卖家（三）](https://chjxx.github.io/2018-baiduIFE/basic/37-38/build/)
 - [第三十九天到第四十一天：我是精明的小卖家（四）](https://chjxx.github.io/2018-baiduIFE/basic/39-41/build/)
+- [第四十二天到第四十三天：开一家餐厅吧（一）](https://chjxx.github.io/2018-baiduIFE/basic/42-43/)
 - [第四十四天到第四十六天：开一家餐厅吧（二）](https://chjxx.github.io/2018-baiduIFE/basic/44-46/)
 - [第四十七天到第四十九天：开一家餐厅吧（三）](https://chjxx.github.io/2018-baiduIFE/basic/47-49/build/)
 - [第五十天到第五十三天：开一家餐厅吧（四）](https://chjxx.github.io/2018-baiduIFE/basic/50-53/build/)
